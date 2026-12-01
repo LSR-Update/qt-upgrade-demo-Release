@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "app": "qt-upgrade-demo",
+  "version": "0.2.0",
+  "release_date": "2026-12-01",
+  "channel": "stable",
+  "changelog": {
+    "added": [
+      "升级检查接入 GitHub / Gitee 双源清单竞速",
+      "更新包 SHA-256 强制校验，不匹配自动切换下载源"
+    ],
+    "changed": [
+      "检查超时策略：连接 3 秒、总超时 8 秒，先成功者胜"
+    ],
+    "fixed": [
+      "修复多源检查时重复提示的问题"
+    ],
+    "removed": []
+  },
+  "packages": [
+    {
+      "name": "qt-upgrade-demo-setup-0.2.0.exe",
+      "kind": "installer",
+      "os": "win-x64",
+      "size": 21490672,
+      "sha256": "18a93c842a3ba28e987dff9555d48487bf1c2e8d1f523c733c231ee0d67e24dd",
+      "urls": [
+        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.0/qt-upgrade-demo-setup-0.2.0.exe"
+      ],
+      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/YHFpbXUADohgLuxA0Bjc8G5annh"
+    },
+    {
+      "name": "qt-upgrade-demo-0.2.0.zip",
+      "kind": "portable",
+      "os": "win-x64",
+      "size": 30303662,
+      "sha256": "0abdf7cae2ae00d0b7cc1e35cec191c1e2d2899e7b7cf99e8ea797dbec060505",
+      "urls": [
+        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.0/qt-upgrade-demo-0.2.0.zip"
+      ],
+      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/YHFpbXUADohgLuxA0Bjc8G5annh"
+    }
+  ],
+  "intranet": {
+    "base": "\\\\172.16.130.30\\驱动软件项目文件\\06_PC软件\\updates\\qt-upgrade-demo",
+    "packages": [
+      "qt-upgrade-demo-setup-0.2.0.exe",
+      "qt-upgrade-demo-0.2.0.zip"
+    ]
+  }
+}
