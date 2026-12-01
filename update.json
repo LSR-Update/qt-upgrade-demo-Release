@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "qt-upgrade-demo",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "release_date": "2026-12-01",
   "channel": "stable",
   "changelog": {
@@ -34,7 +34,7 @@
       "kind": "portable",
       "os": "win-x64",
       "size": 30303662,
-      "sha256": "0abdf7cae2ae00d0b7cc1e35cec191c1e2d2899e7b7cf99e8ea797dbec060505",
+      "sha256": "281ee5f5cf86de41ba3eac2063fbb61ecdd494e3268cd741c9adc6e627d70211",
       "urls": [
         "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.0/qt-upgrade-demo-0.2.0.zip"
       ],
