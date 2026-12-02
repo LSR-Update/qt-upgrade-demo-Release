@@ -21,33 +21,33 @@
   },
   "packages": [
     {
-      "name": "qt-upgrade-demo-setup-0.2.1.exe",
-      "kind": "installer",
-      "os": "win-x64",
-      "size": 21532506,
-      "sha256": "71a85c5f22f5b3e563d4b039d4f3881c80f2be861585ef374778c34eda329da8",
-      "urls": [
-        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-setup-0.2.1.exe"
-      ],
-      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/YHFpbXUADohgLuxA0Bjc8G5annh"
-    },
-    {
       "name": "qt-upgrade-demo-0.2.1.zip",
       "kind": "portable",
       "os": "win-x64",
-      "size": 30308682,
-      "sha256": "ac30abeeb24a7c987d7e9a512a78caf811aa860b6246010799535649c848ba5a",
+      "size": 30318124,
+      "sha256": "91a9aea23b45f4ada663f99339355b5908970f60f8c8c50ddd30c085e0d92146",
       "urls": [
         "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-0.2.1.zip"
       ],
-      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/YHFpbXUADohgLuxA0Bjc8G5annh"
+      "manual": ""
+    },
+    {
+      "name": "qt-upgrade-demo-setup-0.2.1.exe",
+      "kind": "installer",
+      "os": "win-x64",
+      "size": 21540879,
+      "sha256": "b4e236aa670e03641ee4d58201a8055f3cf3105aa6f4ca54f71d7a222ade2717",
+      "urls": [
+        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-setup-0.2.1.exe"
+      ],
+      "manual": ""
     }
   ],
   "intranet": {
     "base": "\\\\172.16.130.30\\驱动软件项目文件\\06_PC软件\\updates\\qt-upgrade-demo",
     "packages": [
-      "qt-upgrade-demo-setup-0.2.1.exe",
-      "qt-upgrade-demo-0.2.1.zip"
+      "qt-upgrade-demo-0.2.1.zip",
+      "qt-upgrade-demo-setup-0.2.1.exe"
     ]
   }
 }
