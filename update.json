@@ -24,8 +24,8 @@
       "name": "qt-upgrade-demo-0.2.1.zip",
       "kind": "portable",
       "os": "win-x64",
-      "size": 30318124,
-      "sha256": "91a9aea23b45f4ada663f99339355b5908970f60f8c8c50ddd30c085e0d92146",
+      "size": 30318187,
+      "sha256": "0d9663d895ecb750f0d79adeb9c75409431519914578d3d888c8ae6e678fb06d",
       "urls": [
         "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-0.2.1.zip"
       ],
@@ -35,8 +35,8 @@
       "name": "qt-upgrade-demo-setup-0.2.1.exe",
       "kind": "installer",
       "os": "win-x64",
-      "size": 21540879,
-      "sha256": "b4e236aa670e03641ee4d58201a8055f3cf3105aa6f4ca54f71d7a222ade2717",
+      "size": 21538300,
+      "sha256": "767a40e31605951adfd925701c7b9d94def69dd239c81f3d821040dca5fd9ec8",
       "urls": [
         "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-setup-0.2.1.exe"
       ],
