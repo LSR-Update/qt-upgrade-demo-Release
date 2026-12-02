@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "qt-upgrade-demo",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "release_date": "2026-12-02",
   "channel": "stable",
   "changelog": {
@@ -10,9 +10,8 @@
       "更新包 SHA-256 强制校验，不匹配自动切换下载源"
     ],
     "changed": [
-      "检查超时策略：连接 3 秒、总超时 8 秒，先成功者胜",
-      "installer 升级改为标准 NSIS 安装向导：完成页可勾选立即运行新版本",
-      "升级包就绪后提示停留 3 秒再退出，向导随后自动打开"
+      "安装竞态加固：NSIS 安装器等锁旧进程退出（有界 30 秒）",
+      "便携版升级 bat 加 taskkill 兜底，防半覆盖混合目录"
     ],
     "fixed": [
       "修复多源检查时重复提示的问题"
@@ -21,33 +20,33 @@
   },
   "packages": [
     {
-      "name": "qt-upgrade-demo-0.2.1.zip",
+      "name": "qt-upgrade-demo-0.2.2.zip",
       "kind": "portable",
       "os": "win-x64",
-      "size": 30318187,
-      "sha256": "0d9663d895ecb750f0d79adeb9c75409431519914578d3d888c8ae6e678fb06d",
+      "size": 30318135,
+      "sha256": "2a66aad6d7ee944c0a92a00e4ed14c911d8dbfcdee055ae0221b836c3c5ae90e",
       "urls": [
-        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-0.2.1.zip"
+        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.2/qt-upgrade-demo-0.2.2.zip"
       ],
-      "manual": ""
+      "manual": "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/latest"
     },
     {
-      "name": "qt-upgrade-demo-setup-0.2.1.exe",
+      "name": "qt-upgrade-demo-setup-0.2.2.exe",
       "kind": "installer",
       "os": "win-x64",
-      "size": 21538300,
-      "sha256": "767a40e31605951adfd925701c7b9d94def69dd239c81f3d821040dca5fd9ec8",
+      "size": 21545512,
+      "sha256": "638235ef4773a54f3dc45f597e4361d010e736dca1d332acb88fa4dac39addc8",
       "urls": [
-        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.1/qt-upgrade-demo-setup-0.2.1.exe"
+        "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/download/v0.2.2/qt-upgrade-demo-setup-0.2.2.exe"
       ],
-      "manual": ""
+      "manual": "https://github.com/LSR-Update/qt-upgrade-demo-Release/releases/latest"
     }
   ],
   "intranet": {
-    "base": "\\\\172.16.130.30\\驱动软件项目文件\\06_PC软件\\updates\\qt-upgrade-demo",
+    "base": "\\\\172.16.130.30\\驱动研发项目文件\\06_PC工具\\updates\\qt-upgrade-demo",
     "packages": [
-      "qt-upgrade-demo-0.2.1.zip",
-      "qt-upgrade-demo-setup-0.2.1.exe"
+      "qt-upgrade-demo-0.2.2.zip",
+      "qt-upgrade-demo-setup-0.2.2.exe"
     ]
   }
 }
